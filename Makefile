@@ -18,7 +18,7 @@ install: all
 	install -Dm644 boot-logo-static.raw $(DESTDIR)$(PREFIX)/share/splashos/boot-logo-static.raw
 	install -Dm644 systemd/splash-boot-screen.service $(DESTDIR)$(UNITDIR)/splash-boot-screen.service
 	install -Dm644 systemd/splash-boot-screen-console.service $(DESTDIR)$(UNITDIR)/splash-boot-screen-console.service
-	for d in gdm emergency rescue; do \
+	for d in gdm greetd emergency rescue; do \
 		install -Dm644 systemd/$$d.service.d/50-splash-boot-screen.conf \
 			$(DESTDIR)$(UNITDIR)/$$d.service.d/50-splash-boot-screen.conf; \
 	done

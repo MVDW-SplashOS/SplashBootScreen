@@ -17,7 +17,7 @@ does not jump. Below it sits a progress bar driven by systemd's
 | `splash-boot-screen.c` | fbdev renderer + progress loop (`--restore-console`, `--extract IN OUT`) |
 | `assets/boot-logo-static.raw.xz` | last frame of the boot manager's `boot-logo.raw` (SPLASHLOGO2, 1 frame) |
 | `systemd/splash-boot-screen.service` | runs in the initrd and after switch-root (`quiet` boots only) |
-| `systemd/gdm.service.d/` | GDM stops the boot screen before mutter takes the display |
+| `systemd/greetd.service.d/`, `systemd/gdm.service.d/` | the display manager stops the boot screen before it takes the display |
 | `systemd/splash-boot-screen-console.service` | gives fbcon + cursor back ~10 s after GDM |
 | `systemd/{emergency,rescue}.service.d/` | console back for the emergency shell |
 | `dracut/90splash-boot-screen/` | puts the boot screen into the initrd |
